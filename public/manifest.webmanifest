@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Dojo Fruit Blade 3D",
+  "short_name": "Fruit Blade",
+  "description": "Chém hoa quả kiếm đạo 3D với vật lý cắt đôi chuẩn góc vuốt, vệt kiếm lụa mượt mà và 4 võ đường chủ đề.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1e1510",
+  "background_color": "#1e1510",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

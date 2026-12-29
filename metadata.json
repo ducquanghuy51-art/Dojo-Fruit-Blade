@@ -1,0 +1,8 @@
+{
+  "name": "Dojo Fruit Blade 3D",
+  "description": "Game chém hoa quả kiếm đạo 3D với cơ chế cắt đôi chuẩn góc vuốt, vệt kiếm lụa mượt mà, nước ép văng 3D bám tường Dojo và 4 võ đường chủ đề.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
